@@ -13,7 +13,7 @@ These are fine unless you have the need for not too many states, because you mig
 A possible solution to save pins would be to use an additional IC and connect to the pins there. This external IC then can be attached via I2C or SPI to your controller, reducing the pin cost a lot. 
 An I2C version would be a PCF8574 or a MCP23008/MCP23017. SPI is provided by MCP23S0/S17.
 These cips reduce the IO pins needed to two for I2C and three for SPI.
-They also provide an interrupt pin to notify the uC that a button press has happened. So constant polling is not required.
+They also provide an interrupt pin (mostly open drain) to notify the uC that a settings change has happened. So constant polling is not required.
 
 ## Analog Pin integration
 
