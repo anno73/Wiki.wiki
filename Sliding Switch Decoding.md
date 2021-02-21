@@ -1,4 +1,3 @@
-# Sliding Switch Decoding
 
 Sometimes you want to select a specific setting on your microcontroller. 
 The simplest way would be to bind each setting to a dedicated input pin.
