@@ -4,7 +4,7 @@ The simplest way would be to bind each setting to a dedicated input pin.
 
 A mechanical switch to make the settings would be a [rotary switch](https://en.wikipedia.org/wiki/Rotary_switch) with 1 common pin and multiple pins connected in turn to the uC, depending on the setting of the switch. Tie the common pin to ground and configure each input pin on your uC as input-pullup (or add a pull-up resistor from the pin to Vcc). An extreme example would be a [1P12T](https://www.aliexpress.com/wholesale?SearchText=Rotary+switch+1p12t&SortType=total_tranpro_desc) (1 pole 12 throw) version which would need 12 IO pins - which is a lot.
 
-You can also use a sliding switch like an [SS24E01-G5](https://www.aliexpress.com/wholesale?SearchText=ss24e01-g5&SortType=total_tranpro_desc) with the restriction that these do not exist for e.g. 12 positions.
+You can also use a sliding switch like an [SS24E01-G5](https://www.aliexpress.com/wholesale?SearchText=ss24e01-g5&SortType=total_tranpro_desc) or a 1571600-1 from [TE Connectivity](https://www.te.com/usa-en/search.html?q=slide%2Bswitches) with the restriction that these do not exist for e.g. 12 positions.
 
 These are fine unless you have the need for not too many states, because you might run out of pins fast.
 
