@@ -49,6 +49,8 @@ But there are also even nastier switches. These bridge depending on the slider s
 There are two rows of 5 pins each, row a and row b.
 Assuming your uC can cope with analog signals between 0V and Vcc (ESP8266 can not!):
 
+Connect pins 1a and 1b to ground.
+
 Connect pins 2a, 2b and 3a to the A/D converter on your uC. Add a pull-up resistor R1 to Vcc aswell.
 
 Add a resistor R2 from 3b to ground.
@@ -57,8 +59,8 @@ Add a resistor R3 from 4a to ground.
 
 Suitable values are
 R1 = 10k
-R2 = 20k
-R3 = 6k8
+R2 = 20k    (2x10k in series)
+R3 = 5k     (2x10k in paralell)
 for somewhat evenly distributed voltage values.
 
 # Summary
